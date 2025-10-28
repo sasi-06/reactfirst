@@ -1,0 +1,12 @@
+npm_modules
+npm_debug.log
+.git
+.gitignore
+README.md
+.env
+nyc_output
+coverage
+.vs_code
+.DS_Store
+*.log
+dist
